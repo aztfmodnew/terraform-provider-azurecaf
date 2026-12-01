@@ -17699,5 +17699,982 @@
       "resource": "Private DNS zone",
       "resource_provider_namespace": "Microsoft.Network/privateDnsZones"
     }
+  },
+  {
+    "name": "azurerm_api_management_standalone_gateway",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z][a-zA-Z0-9-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "apim",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "slug": "apim",
+      "resource": "API Management Service",
+      "resource_provider_namespace": "Microsoft.ApiManagement"
+    }
+  },
+  {
+    "name": "azurerm_api_management_workspace_api_version_set",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z][a-zA-Z0-9-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "apivs",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "slug": "apivs",
+      "resource": "API Management API Version Set",
+      "resource_provider_namespace": "Microsoft.ApiManagement"
+    }
+  },
+  {
+    "name": "azurerm_api_management_workspace_certificate",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z][a-zA-Z0-9-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "apim",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "slug": "apim",
+      "resource": "API Management Service",
+      "resource_provider_namespace": "Microsoft.ApiManagement"
+    }
+  },
+  {
+    "name": "azurerm_api_management_workspace_named_value",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z][a-zA-Z0-9-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "apimnv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "slug": "apimnv",
+      "resource": "API Management Named Value",
+      "resource_provider_namespace": "Microsoft.ApiManagement"
+    }
+  },
+  {
+    "name": "azurerm_api_management_workspace_policy_fragment",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z][a-zA-Z0-9-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "apim",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "slug": "apim",
+      "resource": "API Management Service",
+      "resource_provider_namespace": "Microsoft.ApiManagement"
+    }
+  },
+  {
+    "name": "azurerm_application_load_balancer_security_policy",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "applicat",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "applicat",
+      "resource": "Azure Application Load Balancer Security Policy"
+    }
+  },
+  {
+    "name": "azurerm_automation_runtime_environment",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "automati",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "automati",
+      "resource": "Azure Automation Runtime Environment"
+    }
+  },
+  {
+    "name": "azurerm_automation_runtime_environment_package",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "automati",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "automati",
+      "resource": "Azure Automation Runtime Environment Package"
+    }
+  },
+  {
+    "name": "azurerm_cdn_frontdoor_batch_rule_set",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cdnfront",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cdnfront",
+      "resource": "Azure Cdn Frontdoor Batch Rule Set"
+    }
+  },
+  {
+    "name": "azurerm_cdn_frontdoor_edge_action",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cdnfront",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cdnfront",
+      "resource": "Azure Cdn Frontdoor Edge Action"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_connection_account_key",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Connection Account Key"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_connection_account_managed_identity",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Connection Account Managed Identity"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_connection_api_key",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Connection Api Key"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_connection_custom_keys",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Connection Custom Keys"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_connection_entra_id",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Connection Entra Id"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_project",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Project"
+    }
+  },
+  {
+    "name": "azurerm_cognitive_account_project_connection_entra_id",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "cognitiv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "cognitiv",
+      "resource": "Azure Cognitive Account Project Connection Entra Id"
+    }
+  },
+  {
+    "name": "azurerm_container_app_environment_managed_certificate",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "containe",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "containe",
+      "resource": "Azure Container App Environment Managed Certificate"
+    }
+  },
+  {
+    "name": "azurerm_data_factory_linked_service_sql_managed_instance",
+    "min_length": 1,
+    "max_length": 128,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,126}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "db",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "db",
+      "resource": "Database Resource"
+    }
+  },
+  {
+    "name": "azurerm_data_protection_backup_instance_cosmosdb_account",
+    "min_length": 1,
+    "max_length": 75,
+    "validation_regex": "\"^[a-zA-Z0-9-]{1,75}$\"",
+    "scope": "parent",
+    "slug": "dpbi",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Data Protection Backup Instance",
+      "resource_provider_namespace": "Microsoft.DataProtection/backupVaults/backupInstances"
+    }
+  },
+  {
+    "name": "azurerm_data_protection_backup_instance_data_lake_storage",
+    "min_length": 1,
+    "max_length": 75,
+    "validation_regex": "\"^[a-zA-Z0-9-]{1,75}$\"",
+    "scope": "parent",
+    "slug": "dpbi",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Data Protection Backup Instance",
+      "resource_provider_namespace": "Microsoft.DataProtection/backupVaults/backupInstances"
+    }
+  },
+  {
+    "name": "azurerm_data_protection_backup_policy_cosmosdb_account",
+    "min_length": 1,
+    "max_length": 75,
+    "validation_regex": "\"^[a-zA-Z0-9-]{1,75}$\"",
+    "scope": "parent",
+    "slug": "dpbp",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Data Protection Backup Policy",
+      "resource_provider_namespace": "Microsoft.DataProtection/backupVaults/backupPolicies"
+    }
+  },
+  {
+    "name": "azurerm_data_protection_backup_policy_data_lake_storage",
+    "min_length": 1,
+    "max_length": 75,
+    "validation_regex": "\"^[a-zA-Z0-9-]{1,75}$\"",
+    "scope": "parent",
+    "slug": "dpbp",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Data Protection Backup Policy",
+      "resource_provider_namespace": "Microsoft.DataProtection/backupVaults/backupPolicies"
+    }
+  },
+  {
+    "name": "azurerm_eventgrid_namespace_topic",
+    "min_length": 3,
+    "max_length": 50,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,50}$\"",
+    "scope": "parent",
+    "slug": "egnt",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Azure Event Grid Namespace Topic",
+      "resource_provider_namespace": "Microsoft.EventGrid/namespaces/topics"
+    }
+  },
+  {
+    "name": "azurerm_eventgrid_partner_namespace",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "eventgri",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "eventgri",
+      "resource": "Azure Eventgrid Partner Namespace"
+    }
+  },
+  {
+    "name": "azurerm_eventgrid_partner_registration",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "eventgri",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "eventgri",
+      "resource": "Azure Eventgrid Partner Registration"
+    }
+  },
+  {
+    "name": "azurerm_horizondb_cluster",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "horizond",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "horizond",
+      "resource": "Azure Horizondb Cluster"
+    }
+  },
+  {
+    "name": "azurerm_horizondb_firewall_rule",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "horizond",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "horizond",
+      "resource": "Azure Horizondb Firewall Rule"
+    }
+  },
+  {
+    "name": "azurerm_kubernetes_automatic_cluster",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "kubernet",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "kubernet",
+      "resource": "Azure Kubernetes Automatic Cluster"
+    }
+  },
+  {
+    "name": "azurerm_log_analytics_workspace_table_custom_log",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "loganaly",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "loganaly",
+      "resource": "Azure Log Analytics Workspace Table Custom Log"
+    }
+  },
+  {
+    "name": "azurerm_log_analytics_workspace_table_microsoft",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "loganaly",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "loganaly",
+      "resource": "Azure Log Analytics Workspace Table Microsoft"
+    }
+  },
+  {
+    "name": "azurerm_machine_learning_registry",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "machinel",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "machinel",
+      "resource": "Azure Machine Learning Registry"
+    }
+  },
+  {
+    "name": "azurerm_managed_devops_pool",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "mdp",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Azure Managed Devops Pool"
+    }
+  },
+  {
+    "name": "azurerm_managed_redis",
+    "min_length": 1,
+    "max_length": 63,
+    "validation_regex": "\"^[a-zA-Z0-9]([a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?$\"",
+    "scope": "global",
+    "slug": "managedr",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Azure Managed Redis"
+    }
+  },
+  {
+    "name": "azurerm_mongo_cluster_firewall_rule",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "mongoclu",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "mongoclu",
+      "resource": "Azure Mongo Cluster Firewall Rule"
+    }
+  },
+  {
+    "name": "azurerm_mongo_cluster_user",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "mongoclu",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "mongoclu",
+      "resource": "Azure Mongo Cluster User"
+    }
+  },
+  {
+    "name": "azurerm_netapp_volume_bucket",
+    "min_length": 13,
+    "max_length": 64,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9-]{11,62}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "netappvo",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Azure NetApp Files Bucket",
+      "resource_provider_namespace": "Microsoft.NetApp/netAppAccounts/buckets"
+    }
+  },
+  {
+    "name": "azurerm_netapp_volume_bucket_with_server",
+    "min_length": 13,
+    "max_length": 64,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9-]{11,62}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "netappvo",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Azure NetApp Files Bucket",
+      "resource_provider_namespace": "Microsoft.NetApp/netAppAccounts/buckets"
+    }
+  },
+  {
+    "name": "azurerm_network_manager_ipam_pool_static_cidr",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "nmipam",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Network Manager IPAM Pool Static CIDR",
+      "resource_provider_namespace": "Microsoft.Network"
+    }
+  },
+  {
+    "name": "azurerm_network_manager_routing_rule",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "nmrr",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Network Manager Routing Rule",
+      "resource_provider_namespace": "Microsoft.Network"
+    }
+  },
+  {
+    "name": "azurerm_network_manager_routing_rule_collection",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "nmrrc",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Network Manager Routing Rule Collection",
+      "resource_provider_namespace": "Microsoft.Network"
+    }
+  },
+  {
+    "name": "azurerm_network_security_perimeter_access_rule",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "nspra",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Network Security Perimeter Access Rule",
+      "resource_provider_namespace": "Microsoft.Network"
+    }
+  },
+  {
+    "name": "azurerm_network_security_perimeter_association",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "nspa",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Network Security Perimeter Association",
+      "resource_provider_namespace": "Microsoft.Network"
+    }
+  },
+  {
+    "name": "azurerm_network_security_perimeter_profile",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "nspp",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Network Security Perimeter Profile",
+      "resource_provider_namespace": "Microsoft.Network"
+    }
+  },
+  {
+    "name": "azurerm_oracle_autonomous_database_backup",
+    "min_length": 1,
+    "max_length": 128,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,126}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "db",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "db",
+      "resource": "Database Resource"
+    }
+  },
+  {
+    "name": "azurerm_oracle_autonomous_database_clone_from_backup",
+    "min_length": 1,
+    "max_length": 128,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,126}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "db",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "db",
+      "resource": "Database Resource"
+    }
+  },
+  {
+    "name": "azurerm_oracle_autonomous_database_clone_from_database",
+    "min_length": 1,
+    "max_length": 128,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,126}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "db",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "db",
+      "resource": "Database Resource"
+    }
+  },
+  {
+    "name": "azurerm_oracle_autonomous_database_cross_region_disaster_recovery",
+    "min_length": 1,
+    "max_length": 128,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,126}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "db",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "db",
+      "resource": "Database Resource"
+    }
+  },
+  {
+    "name": "azurerm_oracle_exascale_database_storage_vault",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "oxsv",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Oracle Exadata Database Storage Vault",
+      "resource_provider_namespace": "Oracle.Database/exascaleDbStorageVaults"
+    }
+  },
+  {
+    "name": "azurerm_oracle_resource_anchor",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "oraclere",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "oraclere",
+      "resource": "Azure Oracle Resource Anchor"
+    }
+  },
+  {
+    "name": "azurerm_palo_alto_next_generation_firewall_virtual_hub_strata_cloud_manager",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "paloalto",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "paloalto",
+      "resource": "Azure Palo Alto Next Generation Firewall Virtual Hub Strata Cloud Manager"
+    }
+  },
+  {
+    "name": "azurerm_palo_alto_next_generation_firewall_virtual_network_strata_cloud_manager",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9_]$\"",
+    "scope": "resourceGroup",
+    "slug": "pavng",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "Palo Alto Next Generation Firewall Virtual Network"
+    }
+  },
+  {
+    "name": "azurerm_playwright_workspace",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "playwrig",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "playwrig",
+      "resource": "Azure Playwright Workspace"
+    }
+  },
+  {
+    "name": "azurerm_postgresql_flexible_server_backup",
+    "min_length": 1,
+    "max_length": 128,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,126}[a-zA-Z0-9]$\"",
+    "scope": "parent",
+    "slug": "psqlb",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "resource": "PostgreSQL Flexible Server Backup",
+      "resource_provider_namespace": "Microsoft.DBforPostgreSQL"
+    }
+  },
+  {
+    "name": "azurerm_resource_provider_feature_registration",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "resource",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "resource",
+      "resource": "Azure Resource Provider Feature Registration"
+    }
+  },
+  {
+    "name": "azurerm_search_service_datasource_blob",
+    "min_length": 1,
+    "max_length": 80,
+    "validation_regex": "\"^[a-zA-Z0-9][a-zA-Z0-9._-]{0,78}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "searchse",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9._-]\"",
+    "official": {
+      "slug": "searchse",
+      "resource": "Azure Search Service Datasource Blob"
+    }
+  },
+  {
+    "name": "azurerm_storage_discovery_workspace",
+    "min_length": 4,
+    "max_length": 64,
+    "validation_regex": "\"^[a-zA-Z][a-zA-Z0-9-]{2,62}[a-zA-Z0-9]$\"",
+    "scope": "resourceGroup",
+    "slug": "sdw",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "Storage Discovery Workspace",
+      "resource_provider_namespace": "Microsoft.StorageDiscovery/storageDiscoveryWorkspaces"
+    }
+  },
+  {
+    "name": "azurerm_api_center",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "resourceGroup",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center Service",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services"
+    }
+  },
+  {
+    "name": "azurerm_api_center_metadata_schema",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center Metadata Schema",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/metadataSchemas"
+    }
+  },
+  {
+    "name": "azurerm_api_center_workspace",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center Workspace",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/workspaces"
+    }
+  },
+  {
+    "name": "azurerm_api_center_api",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center API",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/workspaces/apis"
+    }
+  },
+  {
+    "name": "azurerm_api_center_api_deployment",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center API Deployment",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/workspaces/apis/deployments"
+    }
+  },
+  {
+    "name": "azurerm_api_center_api_version",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center API Version",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/workspaces/apis/versions"
+    }
+  },
+  {
+    "name": "azurerm_api_center_api_definition",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center API Definition",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/workspaces/apis/versions/definitions"
+    }
+  },
+  {
+    "name": "azurerm_api_center_environment",
+    "min_length": 3,
+    "max_length": 90,
+    "validation_regex": "\"^[a-zA-Z0-9-]{3,90}$\"",
+    "scope": "parent",
+    "slug": "",
+    "dashes": true,
+    "lowercase": false,
+    "regex": "\"[^a-zA-Z0-9-]\"",
+    "official": {
+      "resource": "API Center Environment",
+      "resource_provider_namespace": "Microsoft.ApiCenter/services/workspaces/environments"
+    }
   }
 ]

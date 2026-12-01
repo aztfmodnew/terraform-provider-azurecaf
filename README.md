@@ -23,7 +23,7 @@ The Azure CAF provider allows you to:
 - **🏷️ Handle prefixes and suffixes** (either manual or as per Azure CAF resource conventions)
 - **✅ Validate existing names** using passthrough mode
 - **🔄 Support multiple naming conventions** (CAF classic, CAF random, passthrough, etc.)
-- **📋 Generate names for 631 Azure resource types** with accurate validation rules
+- **📋 Generate names for 1252 Azure resource types** with accurate validation rules
 
 ## 📦 Quick Start
 
@@ -212,7 +212,7 @@ data "azurecaf_name" "custom_vm" {
 
 ## 🔧 Supported Azure Resources
 
-This provider supports **631 Azure resource types** with accurate naming validation rules. Each resource type has specific constraints for:
+This provider supports **1252 Azure resource types** with accurate naming validation rules. Each resource type has specific constraints for:
 
 - **Minimum and maximum length**
 - **Allowed characters and patterns** 
@@ -234,7 +234,7 @@ This provider supports **631 Azure resource types** with accurate naming validat
 <details>
 <summary>📋 View Full Resource Type List</summary>
 
-For the complete list of 631 supported resource types, see the [Resource Types Documentation](docs/index.md#resource-types).
+For the complete list of 1252 supported resource types, see the [Resource Types Documentation](docs/index.md#resource-types).
 
 </details>
 
@@ -404,12 +404,12 @@ The test files are organized as follows:
 - **Integration Tests**: Tests with the prefix `TestAcc` that interact with Terraform directly
 - **Error Handling Tests**: Tests that verify proper error reporting in edge cases
 - **Complete Coverage Tests**: Tests designed specifically to achieve maximum code coverage
-- **Resource Matrix Tests**: Comprehensive validation of all 631 resource types
+- **Resource Matrix Tests**: Comprehensive validation of all 1252 resource types
 - **Constraint Tests**: Validation of resource naming constraints and limitations
 
 ### Comprehensive Testing Framework
 
-The provider includes a comprehensive testing framework that validates all 631 Azure resource types:
+The provider includes a comprehensive testing framework that validates all 1252 Azure resource types:
 
 ```bash
 # Run comprehensive tests for all resource types
@@ -426,7 +426,7 @@ make test_resource_definitions
 ```
 
 This framework ensures:
-- **100% Resource Coverage**: All 631 resource types are tested
+- **100% Resource Coverage**: All 1252 resource types are tested
 - **Naming Validation**: Each resource type's naming constraints are verified
 - **Category Organization**: Resources are tested by logical categories (Compute, Networking, etc.)
 - **Edge Case Testing**: Complex naming scenarios and error conditions are validated
@@ -474,7 +474,7 @@ make test_all
 make test_ci
 
 # Comprehensive testing framework
-make test_all_resources          # Test all 631 resource types
+make test_all_resources          # Test all 1252 resource types
 make test_resource_matrix        # Category-based resource testing
 make test_resource_constraints   # Validation constraint testing
 make test_resource_definitions   # Resource definition completeness
@@ -547,7 +547,7 @@ For detailed contribution guidelines, see [CONTRIBUTING.md](.github/CONTRIBUTING
 
 ## 📊 Resource Status
 
-This provider supports 631 Azure resource types. Here's the implementation status compared to the azurerm provider:
+This provider supports 1252 Azure resource types. Here's the implementation status compared to the azurerm provider:
 
 <details>
 <summary>🔍 View Detailed Resource Status Table</summary>

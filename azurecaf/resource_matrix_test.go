@@ -155,6 +155,9 @@ func TestResourceConstraints(t *testing.T) {
 			return def.MaxLength >= def.MinLength && def.MaxLength <= 2048
 		},
 		"ValidCafPrefix": func(name string, def ResourceStructure) bool {
+			if isResourceWithoutCAFSlug(name) {
+				return def.CafPrefix == ""
+			}
 			// General resource types are designed not to use CAF prefixes
 			if name == "general" || name == "general_safe" {
 				return def.CafPrefix == ""

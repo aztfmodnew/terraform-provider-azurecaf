@@ -162,6 +162,10 @@ func main() {
 	// Priority handling: azurerm_storage_account gets priority for "st" slug
 	slugMap := make(map[string]string)
 	for _, res := range uniqueData {
+		// Keep the legacy empty-key alias for general, but never let slugless resources claim it.
+		if res.CafPrefix == "" && res.ResourceTypeName != "general" {
+			continue
+		}
 		if _, exists := slugMap[res.CafPrefix]; !exists {
 			slugMap[res.CafPrefix] = res.ResourceTypeName
 		} else if res.CafPrefix == "st" && res.ResourceTypeName == "azurerm_storage_account" {

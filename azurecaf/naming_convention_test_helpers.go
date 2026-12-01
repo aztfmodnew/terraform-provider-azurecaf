@@ -8,6 +8,22 @@ import (
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"
 )
 
+var resourceTypesWithoutCAFSlug = map[string]struct{}{
+	"azurerm_api_center":                 {},
+	"azurerm_api_center_metadata_schema": {},
+	"azurerm_api_center_workspace":       {},
+	"azurerm_api_center_api":             {},
+	"azurerm_api_center_api_deployment":  {},
+	"azurerm_api_center_api_version":     {},
+	"azurerm_api_center_api_definition":  {},
+	"azurerm_api_center_environment":     {},
+}
+
+func isResourceWithoutCAFSlug(resourceType string) bool {
+	_, exists := resourceTypesWithoutCAFSlug[resourceType]
+	return exists
+}
+
 // NamingConventionTestCase represents a test case for naming conventions
 type NamingConventionTestCase struct {
 	Name                string

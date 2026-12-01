@@ -30,7 +30,7 @@ The Azure CAF Terraform Provider is designed to support the Microsoft Cloud Adop
 - **Naming Convention Enforcement**: Ensures Azure resource names follow CAF guidelines
 - **Resource Validation**: Validates names against Azure-specific constraints
 - **Flexibility**: Supports multiple naming patterns and customization options
-- **Comprehensive Coverage**: Supports 631 Azure resource types
+- **Comprehensive Coverage**: Supports 1252 Azure resource types
 
 ### Architecture
 

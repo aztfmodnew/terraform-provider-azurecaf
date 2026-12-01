@@ -86,7 +86,6 @@ func TestRegexValidationMaxLength(t *testing.T) {
 }
 
 func TestRegexValidationDashes(t *testing.T) {
-	content := "aaa-aaa"
 	for _, resource := range ResourceDefinitions {
 		exp, err := regexp.Compile(resource.ValidationRegExp)
 		if err != nil {
@@ -94,6 +93,11 @@ func TestRegexValidationDashes(t *testing.T) {
 			t.Fail()
 		}
 		dashes := resource.Dashes
+		minimumLength := resource.MinLength
+		if minimumLength < 3 {
+			minimumLength = 3
+		}
+		content := strings.Repeat("a", minimumLength-2) + "-a"
 		if exp.MatchString(content) == !dashes {
 			t.Logf("Error on the regex %s for the resource %s using dashes", resource.ValidationRegExp, resource.ResourceTypeName)
 			t.Fail()

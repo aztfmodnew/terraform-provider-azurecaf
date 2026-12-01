@@ -93,8 +93,8 @@ func TestResourceDefinitionCompleteness(t *testing.T) {
 		if definition.ResourceTypeName == "" {
 			issues = append(issues, fmt.Sprintf("%s: missing ResourceTypeName", resourceType))
 		}
-		// Skip CafPrefix check for general resource types that are designed not to use prefixes
-		if definition.CafPrefix == "" && resourceType != "general" && resourceType != "general_safe" {
+		// Skip CafPrefix check for resource types intentionally defined without a slug.
+		if definition.CafPrefix == "" && resourceType != "general" && resourceType != "general_safe" && !isResourceWithoutCAFSlug(resourceType) {
 			issues = append(issues, fmt.Sprintf("%s: missing CafPrefix", resourceType))
 		}
 		if definition.MinLength <= 0 {

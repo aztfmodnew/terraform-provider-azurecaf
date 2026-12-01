@@ -1,14 +1,14 @@
 # Azure CAF Terraform Provider - AI Agent Instructions
 
 ## Project Overview
-This is a Terraform provider for Azure resource naming following Cloud Adoption Framework (CAF) guidelines. It generates compliant names for 631+ Azure resource types with validation, cleaning, and multiple naming conventions.
+This is a Terraform provider for Azure resource naming following Cloud Adoption Framework (CAF) guidelines. It generates compliant names for 1252 Azure resource types with validation, cleaning, and multiple naming conventions.
 
 **Origin**: Fork of aztfmod/azurecaf starting from v1.2.28 with independent evolution.
 
 ## Architecture
 
 ### Core Components
-- **`resourceDefinition.json`**: Single source of truth for ALL Azure resource naming rules (17K+ lines, 631+ resources)
+- **`resourceDefinition.json`**: Single source of truth for ALL Azure resource naming rules (18K+ lines, 1252 resources)
   - Each entry defines: `name`, `min_length`, `max_length`, `validation_regex`, `scope`, `slug`, `dashes`, `lowercase`, `regex`, `official` block
   - Official slugs from Microsoft CAF docs stored in `official.slug` field
 - **`gen.go`**: Code generator that reads resourceDefinition.json → generates `models_generated.go`
@@ -35,7 +35,7 @@ This is a Terraform provider for Azure resource naming following Cloud Adoption 
 ```bash
 make unittest              # Fast unit tests
 make test_integration      # TF_ACC=1 integration tests
-make test_all_resources    # Test ALL 631 resource types (30min timeout)
+make test_all_resources    # Test ALL 1252 resource types (30min timeout)
 make test_ci               # CI suite: unit + coverage + validation
 make test_coverage_html    # Generate HTML coverage report
 ```
@@ -155,7 +155,7 @@ make test_resource_definitions
 - Unit tests for all new functions
 - Integration tests for resource/data source changes
 - Coverage > 80% for new code
-- All 631 resource types must validate without errors
+- All 1252 resource types must validate without errors
 
 ## External Dependencies
 - Terraform Plugin SDK v2

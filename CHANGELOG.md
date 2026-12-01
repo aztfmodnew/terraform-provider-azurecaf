@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- (placeholder)
+- Added 57 nameable AzureRM resource definitions and eight API Center ARM resource definitions.
 
 ### Changed
 - (placeholder)
